@@ -1,0 +1,61 @@
+.lineimg {
+    display: block;
+    align-self: center;
+    height: 20px;
+    width: auto;
+}
+
+.subheading {
+    font-size: 25px;
+    font-style: italic;
+}
+
+.scratch {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(78, 143, 78);
+    background-color: aquamarine;
+    padding: 10px;
+}
+
+.scratch header {
+    width: 100%;
+    height: 60vh;
+    /* clip-path: inset(20% 0 20% 0 ); */
+    /* object-position: center;
+    overflow: hidden; */
+    background-image: url('https://premiumpropertydirect.co.uk/wp-content/uploads/2024/09/Land-Acquisition.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.scratch a {
+    display: block;
+    text-align: center;
+    padding: 20px;
+    background-color: rgb(125, 179, 125);
+}
+
+.main {
+    display: flex;
+    justify-content:space-between
+}
+
+/* .textbox {
+    flex: auto;
+} */
+
+.video {
+    /* flex: auto; */
+    align-self: center;
+    width: 40vw;
+    
+}
+
+.contact-honeypot {
+    position: absolute;
+    left: -10000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
