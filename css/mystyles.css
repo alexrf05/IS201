@@ -46,10 +46,15 @@
 } */
 
 .video {
-    /* flex: auto; */
     align-self: center;
-    width: 40vw;
-    
+    width: 55vw;
+}
+
+.video iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
 }
 
 .contact-honeypot {
