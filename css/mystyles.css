@@ -35,6 +35,9 @@
     padding: 20px;
     background-color: rgb(125, 179, 125);
 }
+.scratch a:hover {
+    color: aliceblue;
+}
 
 .main {
     display: flex;
@@ -47,7 +50,7 @@
 
 .video {
     align-self: center;
-    width: 55vw;
+    width: 60vw;
 }
 
 .video iframe {
@@ -57,6 +60,8 @@
     border: 0;
 }
 
+
+/* Ai Generated code for some protection against bot spam */
 .contact-honeypot {
     position: absolute;
     left: -10000px;
